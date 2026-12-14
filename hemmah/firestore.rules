@@ -1,0 +1,77 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /menu/{id}    { allow read: if true; allow write: if false; }
+    match /matches/{id} { allow read: if true; allow write: if false; }
+
+    match /messages/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['name', 'email', 'subject', 'message', 'createdAt'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.email is string && request.resource.data.email.size() <= 200
+        && request.resource.data.subject is string && request.resource.data.subject.size() > 0 && request.resource.data.subject.size() <= 200
+        && request.resource.data.message is string && request.resource.data.message.size() >= 10 && request.resource.data.message.size() <= 2000
+        && request.resource.data.createdAt == request.time;
+      allow read, update, delete: if false;
+    }
+
+    match /orders/{id} {
+      allow create: if request.auth != null
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.items is list && request.resource.data.items.size() > 0 && request.resource.data.items.size() <= 50
+        && request.resource.data.total is number && request.resource.data.total > 0
+        && request.resource.data.createdAt == request.time;
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // طلبات التسجيل (صفحة التسجيل): إنشاء فقط، بدون قراءة من الموقع
+    match /registrations/{id} {
+      allow create: if request.resource.data.type in ['kids', 'adults']
+        && request.resource.data.plan in ['single', 'monthly', 'weekly']
+        && request.resource.data.keys().size() <= 15
+        && request.resource.data.createdAt == request.time;
+      allow read, update, delete: if false;
+    }
+
+    // طلبات المتجر الرياضي (منفصلة عن طلبات الكافتيريا orders)
+    match /storeOrders/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['items', 'total', 'createdAt'])
+        && request.resource.data.items is list && request.resource.data.items.size() > 0 && request.resource.data.items.size() <= 50
+        && request.resource.data.total is number && request.resource.data.total > 0
+        && request.resource.data.createdAt == request.time;
+      allow read, update, delete: if false;
+    }
+
+    // بيانات تُعرض في الموقع (القراءة للجميع، الكتابة من لوحة Firebase أو سكربت seed فقط)
+    match /fields/{id}          { allow read: if true; allow write: if false; }
+    match /trophies/{id}        { allow read: if true; allow write: if false; }
+    match /upcomingMatches/{id} { allow read: if true; allow write: if false; }
+    match /results/{id}         { allow read: if true; allow write: if false; }
+    match /products/{id}        { allow read: if true; allow write: if false; }
+    match /plans/{id}           { allow read: if true; allow write: if false; }
+
+    // حجز الملاعب: المستخدم المسجل يقرأ حجوزاته فقط
+    match /bookings/{id} {
+      allow create: if request.auth != null
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.keys().hasOnly(['fieldId', 'fieldName', 'date', 'time', 'timeLabel', 'duration', 'players', 'name', 'phone', 'total', 'userId', 'createdAt'])
+        && request.resource.data.name is string && request.resource.data.name.size() >= 3 && request.resource.data.name.size() <= 100
+        && request.resource.data.phone is string && request.resource.data.phone.size() <= 20
+        && request.resource.data.total is number && request.resource.data.total > 0
+        && request.resource.data.createdAt == request.time;
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // خانات الوقت المحجوزة (بدون بيانات شخصية). إنشاؤها فقط، فلا يمكن حجز نفس الخانة مرتين
+    match /bookedSlots/{slot} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['fieldId', 'date', 'unit'])
+        && request.resource.data.fieldId is string && request.resource.data.date is string && request.resource.data.unit is int
+        && slot == request.resource.data.fieldId + '_' + request.resource.data.date + '_' + string(request.resource.data.unit);
+      allow update, delete: if false;
+    }
+  }
+}

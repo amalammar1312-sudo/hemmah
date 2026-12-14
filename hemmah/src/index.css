@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-white font-sans text-navy-800 antialiased; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-2 text-sm font-bold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brand-dark; }
+  .btn-light { @apply btn bg-white text-navy-800 hover:bg-brand-soft; }
+  .field { @apply w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand; }
+  .lift { @apply transition duration-300 hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:transform-none; }
+  .zoom-img { @apply transition-transform duration-500 group-hover:scale-110 group-hover:rotate-1 motion-reduce:transition-none motion-reduce:group-hover:transform-none; }
+  .btn-outline { @apply btn border border-brand bg-white text-navy-800 hover:bg-brand-soft; }
+  .btn-dark { @apply btn bg-navy-800 text-white hover:bg-navy-700; }
+  .chip { @apply inline-block rounded-full border border-slate-200 bg-brand-soft px-3 py-0.5 text-xs text-navy-700; }
+  .chip-light { @apply inline-block rounded-full border border-white/30 bg-white/10 px-3 py-0.5 text-xs text-white; }
+  .card { @apply rounded-lg border border-slate-200 bg-white; }
+}
+
+/* أيقونات Material Symbols (صفحات روى) */
+.material-symbols-outlined {
+  display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+  box-sizing: content-box; overflow: hidden; white-space: nowrap;
+  direction: ltr; vertical-align: middle;
+}
