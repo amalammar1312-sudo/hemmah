@@ -1,0 +1,89 @@
+{
+  "trophies": [
+    {
+      "id": 1,
+      "date": "نوفمبر 2026",
+      "title": "بطولة دوري الأكاديميات الإقليمية",
+      "subtitle": "المركز الأول — فئة تحت 14 سنة",
+      "text": "تتويج مستحق بعد 7 انتصارات متتالية وأداء دفاعي وهجومي متكامل.",
+      "alt": "كأس دوري الأكاديميات",
+      "img": "https://lh3.googleusercontent.com/aida/ALJJyrDg9omunqlpaGBuAefOoN3aEhQzwm5D_ShSaNVcTMwlPJLIdcMNyOhCvdFbThDcxDluO0q4bnAg1MQH_DyJFttiYdXSQIxv43naRU3TOhTpaZSVUcE_6mTGBlZcpelC-t7heOGJn4xCtTRwD_-zjEsSHTHJqnGKjJwlRZki5nhg7LF3WAIfFDr0r6p4u86gKsIERo1bVk1hdNWJCm89_BDw2ln95eBgZT85bkYzvZiSUPiSd3hJPWrXKt4cJ4g"
+    },
+    {
+      "id": 2,
+      "date": "أغسطس 2026",
+      "title": "كأس النخبة للهواة (11×11)",
+      "subtitle": "المركز الأول والميدالية الذهبية",
+      "text": "فوز فريق هِمّة الأول في النهائي بنتيجة 3–1 وسط حضور جماهيري كبير.",
+      "alt": "بطولة الصيف للكبار",
+      "img": "https://lh3.googleusercontent.com/aida/ALJJyrCKPiKDR8sG5l7s8flycwzNz5L9auJzDDfw2iNLnFSX2Kp69WhAMABv1mFbKOdqW59iQ4SDjrhjzWOe5qfjygcUBew9tK5Xa-28aaiQiqw8kA3M5a6QYmzsUmSIlKtcN5htR89NLDHMtiMQFSEc7BGGc1FnOUAbmuvziUvTx_aQNBt4BNRAr-opYgaNIc9P7UBnb91q77xvAqsFMkPkV1iYl_FARXyZnYwwkJx0LsSb0FSdosQzRXcQ"
+    },
+    {
+      "id": 3,
+      "date": "مايو 2026",
+      "title": "مهرجان براعم المستقبل",
+      "subtitle": "جائزة الروح الرياضية وأفضل أكاديمية",
+      "text": "تكريم خاص لأكاديمية هِمّة على الانضباط والمهارات الفردية للناشئين.",
+      "alt": "مهرجان البراعم",
+      "img": "https://lh3.googleusercontent.com/aida/ALJJyrDab9RApaiVEr3jxuHqBO1z5TFBqVHrsc6Ia4L6Ag5_hM0spMKbED41cyUiCvoWbH2Ie-xs9mCXqRV4VViIGN2_x6N8EgghmUfHKt4tTlsYtr9d98dnLYBBaq8YRR2Mlq5FRWmhQ0ws12aNHVX8lW3rRVcoGS2Ja0EZMNkyqRmJn9pK3K8-rX93vpdXAtVhIdI1ovL24-VrYToENS73BVgWGhm6Hz0E6w1uWJjLMg6uP8Rm_lFtZg"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 1,
+      "competition": "دوري البراعم",
+      "status": "قريباً",
+      "statusTone": "warning",
+      "title": "أكاديمية هِمّة × نادي النخبة",
+      "venue": "ملعب البطولة الرئيسي (11×11)",
+      "date": "12 ديسمبر 2026",
+      "time": "05:30 م"
+    },
+    {
+      "id": 2,
+      "competition": "بطولة الهواة",
+      "status": "مفتوحة للحضور",
+      "statusTone": "success",
+      "title": "فريق هِمّة الأول × صقور المدينة",
+      "venue": "ملعب التحدي (7×7)",
+      "date": "13 ديسمبر 2026",
+      "time": "08:00 م"
+    },
+    {
+      "id": 3,
+      "competition": "لقاء ودي",
+      "status": "مجدولة",
+      "statusTone": "primary",
+      "title": "ناشئو هِمّة × أبطال المستقبل",
+      "venue": "ملعب المهارة (5×5)",
+      "date": "15 ديسمبر 2026",
+      "time": "06:15 م"
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "meta": "28 نوفمبر 2026 • نهائي دوري الأكاديميات",
+      "title": "أكاديمية هِمّة (تحت 14) × شباب الاتحاد",
+      "scorers": "مسجلو الأهداف: عمر السالم (د 18، د 64)، زياد العتيبي (د 42)",
+      "score": "3 - 1",
+      "outcome": "win"
+    },
+    {
+      "id": 2,
+      "meta": "21 نوفمبر 2026 • دوري الكبار",
+      "title": "فريق هِمّة الأول × نجوم الشمال",
+      "scorers": "مسجلو الأهداف: فهد القحطاني (د 31)، خالد الدوسري (د 77)",
+      "score": "2 - 2",
+      "outcome": "draw"
+    },
+    {
+      "id": 3,
+      "meta": "14 نوفمبر 2026 • بطولة المهارة 5×5",
+      "title": "براعم هِمّة × أكاديمية المجد",
+      "scorers": "مسجلو الأهداف: سيف الحربي (د 9، د 22)، ريان الشهري (د 15، د 29)",
+      "score": "4 - 0",
+      "outcome": "win"
+    }
+  ]
+}
