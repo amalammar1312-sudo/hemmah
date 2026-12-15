@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "ملعب البطولة الرئيسي (11×11)",
+    "alt": "ملعب البطولة الرئيسي",
+    "status": "متاح اليوم",
+    "statusTone": "success",
+    "subtitle": "ملعب رقم 1 • عشب صناعي FIFA Pro",
+    "features": [
+      "مدرجات جماهيرية + إنارة كاشفة",
+      "غرف تبديل مستقلة للفريقين"
+    ],
+    "price": 350,
+    "img": "https://lh3.googleusercontent.com/aida/ALJJyrAK7tY2v9jQdkWi7RScdsHkma6FD0AnzO2rPmRuefqe6ePufmxOr4baIcrZx5PrXarSsPq12tNWNuwnkJW2L_TF_DLRtH14fEq1k4QTbW60o2JB4IZByueKonDH3CSfJdlCEpOYWz6nO9Mj_jaddSE8835kj4kdEMnRS4chfdmWRmDnhbMXjbg7u0rR77Oaon5cJ7y8o8UfqjRl_NxM5_G6JLwlvjf84YiLC8vBXHW-iKGE4SU"
+  },
+  {
+    "id": "2",
+    "name": "ملعب التحدي (7×7)",
+    "alt": "ملعب التحدي 7×7",
+    "status": "متاح اليوم",
+    "statusTone": "success",
+    "subtitle": "ملعب رقم 2 • مثالي للمباريات الودية",
+    "features": [
+      "مقاعد بدلاء مظللة + شبك محيطي",
+      "قريب من منطقة الكافتيريا"
+    ],
+    "price": 220,
+    "img": "https://lh3.googleusercontent.com/aida/ALJJyrDS8guGe9lycmzN5dn_ZpJf-kPkLKIFRMXRa0yMNgr0k6CFBrlqtdaNVDHDUMrJRtP36Lsgeada7x6mZmvpuD4NX9scvvaneQRJnM_MYO5nZH9mpsty5ptlU6sj_ZAao3XU5XdGlt26ec6kpKyVbsIeuTfLe3m7caAqJcOsUtWAWs4Oopyk-IftW4fPBjmnqYcRTkc7FESg5W2sSwJpfsgu_4k5v9tSP3V4aEq8XZa6YozH"
+  },
+  {
+    "id": "3",
+    "name": "ملعب المهارة المغطى (5×5)",
+    "alt": "ملعب المهارة 5×5",
+    "status": "أوقات محدودة",
+    "statusTone": "warning",
+    "subtitle": "ملعب رقم 3 • مظلل بالكامل",
+    "features": [
+      "مناسب للعب السريع والتمارين",
+      "تهوية ممتازة وإضاءة LED"
+    ],
+    "price": 150,
+    "img": "https://lh3.googleusercontent.com/aida/ALJJyrBlTsdQVOUfWVB1zAQuJ9OLOFZHRD7p11c57PjCBX6IlXK8ia3Ao_EiK4cUmvX7ajDTNy8V3amy1sJlYPsgDpvmdzwSsTUtSoMaI1ksomHoWeBfalZXv2jjAIGkyo_M_Xno2b6e9r_kv2NbyLVZIP_YIdy1Gnxy3NXwd6DHqUVGJUunrmbWyrfnt4WcaX9_asbUEoPaVFO5fX65QvO-OG_7zPLh_cYIev5Z3HOBwryPpIop"
+  }
+]
